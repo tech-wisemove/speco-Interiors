@@ -32,7 +32,8 @@ jobs:
           cache-dependency-path: package-lock.json
 
       - name: Install dependencies
-        run: npm ci
+        # npm ci fails when lockfile lags optional peer resolves (e.g. @emnapi); install is reliable for Pages builds
+        run: npm install
 
       - name: Show env presence (no secret values)
         env:
