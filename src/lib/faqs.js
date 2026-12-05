@@ -1,7 +1,7 @@
 export const FALLBACK_FAQS = [
   {
     _id: 'faq-1',
-    question: 'What services does SPECO Interiors offer?',
+    question: 'What services does Speco Interior LLP offer?',
     answer:
       'We design, manufacture, and install modular kitchens, custom wardrobes, living room and bedroom interiors, TV and dressing units, commercial interiors, and complete turnkey interior solutions for homes and businesses.',
     order: 1,
@@ -17,7 +17,7 @@ export const FALLBACK_FAQS = [
     _id: 'faq-3',
     question: 'Where are you located and which areas do you serve?',
     answer:
-      'We are at Edayar Industrial Area, Kochi \u2013 683110. We have delivered homes in Kochi, including Kaloor, and in Pathanamthitta, and we are happy to discuss projects in nearby areas as well.',
+      'We are at Varikoli, Thiruvaniyoor, Ernakulam, Kerala – 682308. We have delivered homes in Kochi, including Kaloor, and in Pathanamthitta, and we are happy to discuss projects in nearby areas as well.',
     order: 3,
   },
   {

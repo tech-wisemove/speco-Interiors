@@ -11,18 +11,18 @@ export function generateStaticParams() {
 export function generateMetadata({ params }) {
   const blog = getFallbackBlogBySlug(params.slug);
   if (!blog) return {};
-  const title = blog.seo?.metaTitle || `${blog.title} | SPECO Interiors Kochi`;
+  const title = blog.seo?.metaTitle || `${blog.title} | Speco Interior LLP Kochi`;
   return buildMetadata({
     title,
     description:
       blog.seo?.metaDescription ||
       blog.excerpt ||
-      `${blog.title} — interior design insights from SPECO Interiors, Kochi.`,
+      `${blog.title} — interior design insights from Speco Interior LLP, Kochi.`,
     path: `/blogs/${blog.slug}`,
     image: blog.seo?.ogImage || blog.coverImage?.url,
     keywords: [
       ...(blog.tags || []),
-      'SPECO Interiors',
+      'Speco Interior LLP',
       'interior designers in Kochi',
       'best interior designers in Kochi',
     ],

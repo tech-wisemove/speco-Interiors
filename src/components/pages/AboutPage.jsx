@@ -54,7 +54,7 @@ export default function AboutPage() {
           with care &amp; precision
         </h2>
         <p>
-          SPECO Interiors creates elegant, functional, and timeless residential and
+          Speco Interior LLP creates elegant, functional, and timeless residential and
           commercial interiors — delivering quality craftsmanship through innovative design and
           advanced manufacturing in Kochi.
         </p>
@@ -73,7 +73,7 @@ export default function AboutPage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={withBase("/images/projects/jpg/project-15.jpg")}
-            alt="Custom navy wardrobe and vanity by SPECO Interiors"
+            alt="Custom navy wardrobe and vanity by Speco Interior LLP"
             loading="lazy"
           />
         </figure>
@@ -149,8 +149,8 @@ export default function AboutPage() {
         consistent from drawing to delivery.
       </p>
       <div className="about-facility__meta">
-        <span>Mattakuzhi, Ernakulam</span>
-        <span>, Kerala, India</span>
+        <span>Varikoli, Thiruvaniyoor, Ernakulam</span>
+        <span>, Kerala – 682308</span>
       </div>
       <a href={withBase("/services")} className="about-facility__link">
         Explore our services →
@@ -171,7 +171,7 @@ export default function AboutPage() {
           Every space we build is designed with care, made with precision in our own facility,
           and installed by one accountable team, from first sketch to final handover.
         </p>
-        <cite>The SPECO Interiors promise</cite>
+        <cite>The Speco Interior LLP promise</cite>
       </blockquote>
       <div className="about-voice__actions">
         <a href={withBase("/testimonials")} className="more-39291">

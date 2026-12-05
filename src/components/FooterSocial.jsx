@@ -2,13 +2,13 @@ const SOCIAL = [
   {
     key: 'instagram',
     label: 'Instagram',
-    href: 'https://www.instagram.com/SPECOinteriors/',
+    href: 'https://www.instagram.com/specointeriorllp/',
     icon: 'fab fa-instagram',
   },
   {
     key: 'facebook',
     label: 'Facebook',
-    href: 'https://www.facebook.com/',
+    href: 'https://www.facebook.com/specointeriorllp/',
     icon: 'fab fa-facebook-f',
   },
   {

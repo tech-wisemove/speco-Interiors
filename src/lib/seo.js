@@ -1,7 +1,7 @@
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';
-export const BRAND_NAME = 'SPECO Interiors';
-export const BRAND_SHORT = 'SPECO Interiors';
+export const BRAND_NAME = 'Speco Interior LLP';
+export const BRAND_SHORT = 'SPECO';
 export const TAGLINE = 'Spaces That Speak Your Style.';
 export const LOGO_PATH = '/images/logo-tr.png';
 /** Social share / Open Graph thumbnail (WhatsApp, Facebook, LinkedIn, etc.) */
@@ -9,7 +9,7 @@ export const OG_IMAGE_PATH = '/images/og-share.jpg';
  
 /**
  * Primary GEO / local SEO focus.
- * TODO: add the real postalCode, latitude and longitude for Mattakuzhi.
+ * TODO: add the real latitude and longitude for Varikoli, Thiruvaniyoor.
  * They are left empty on purpose: wrong coordinates hurt local SEO more than
  * none. Empty values are skipped automatically in meta tags and JSON-LD.
  */
@@ -19,19 +19,23 @@ export const GEO = {
   position: '9.9616375;76.3581094', // 'lat;long' once known, e.g. '10.0000;76.0000'
   latitude: null,
   longitude: null,
-  postalCode: '682309', 
-  streetAddress: 'Mattakuzhi',
+  postalCode: '682308',
+  streetAddress: 'Varikoli, Thiruvaniyoor',
   addressLocality: 'Ernakulam',
   addressRegion: 'Kerala',
   addressCountry: 'IN',
   phone: '+919061104584',
-  phones: ['+919061104584', '+919400104541'],
-  email: 'info@SPECOinteriors.com',
+  phones: ['+919061104584', '+919061104541'],
+  email: 'specointeriorllp@gmail.com',
+  mapsUrl: 'https://maps.app.goo.gl/uDhUxFa1M1nMFpv4A?g_st=iw',
+  instagramUrl: 'https://www.instagram.com/specointeriorllp/',
+  facebookUrl: 'https://www.facebook.com/specointeriorllp/',
 };
  
 const hasCoords = (g) => typeof g.latitude === 'number' && typeof g.longitude === 'number';
  
 export const DEFAULT_KEYWORDS = [
+  'Speco Interior LLP',
   'SPECO Interiors',
   'best interior designers in Kochi',
   'interior designers in Kochi',
@@ -47,28 +51,28 @@ export const DEFAULT_KEYWORDS = [
 ];
  
 export const DEFAULT_DESCRIPTION =
-  'SPECO Interiors designs residential and commercial interiors, modular kitchens, and custom wardrobes in Kochi and Ernakulam. Design, in-house manufacturing, and installation under one roof from Mattakuzhi, Ernakulam.';
+  'Speco Interior LLP designs residential and commercial interiors, modular kitchens, and custom wardrobes in Kochi and Ernakulam. Design, in-house manufacturing, and installation under one roof from Varikoli, Thiruvaniyoor, Ernakulam.';
  
 /**
  * Central page SEO for titles, descriptions, and AEO-friendly phrasing.
  */
 export const PAGE_SEO = {
   home: {
-    title: 'SPECO Interiors | Interior Designers in Kochi & Ernakulam',
+    title: 'Speco Interior LLP | Interior Designers in Kochi & Ernakulam',
     description: DEFAULT_DESCRIPTION,
     path: '/',
     keywords: DEFAULT_KEYWORDS,
   },
   about: {
-    title: 'About SPECO Interiors | Ten Years of Design in Kerala',
+    title: 'About Speco Interior LLP | Ten Years of Design in Kerala',
     description:
-      'For a decade, SPECO Interiors has brought creativity, technical insight, and hands-on craftsmanship to homes and businesses. Personalised design with advanced in-house manufacturing.',
+      'For a decade, Speco Interior LLP has brought creativity, technical insight, and hands-on craftsmanship to homes and businesses. Personalised design with advanced in-house manufacturing.',
     path: '/about',
   },
   services: {
-    title: 'Interior Design Services in Kochi | SPECO Interiors',
+    title: 'Interior Design Services in Kochi | Speco Interior LLP',
     description:
-      'Residential interiors, commercial interiors, modular kitchens, custom wardrobes, living and bedroom interiors, and complete interior solutions from SPECO Interiors.',
+      'Residential interiors, commercial interiors, modular kitchens, custom wardrobes, living and bedroom interiors, and complete interior solutions from Speco Interior LLP.',
     path: '/services',
     keywords: [
       ...DEFAULT_KEYWORDS,
@@ -79,57 +83,57 @@ export const PAGE_SEO = {
     ],
   },
   projects: {
-    title: 'Interior Design Projects in Kerala | SPECO Interiors',
+    title: 'Interior Design Projects in Kerala | Speco Interior LLP',
     description:
-      'Explore living rooms, modular kitchens, bedrooms, and wardrobes crafted by SPECO Interiors. Ideas imagined, spaces realised.',
+      'Explore living rooms, modular kitchens, bedrooms, and wardrobes crafted by Speco Interior LLP. Ideas imagined, spaces realised.',
     path: '/projects',
   },
   gallery: {
-    title: 'Interior Design Gallery | SPECO Interiors',
+    title: 'Interior Design Gallery | Speco Interior LLP',
     description:
-      'Browse the SPECO Interiors gallery: homes and spaces crafted with precision and care.',
+      'Browse the Speco Interior LLP gallery: homes and spaces crafted with precision and care.',
     path: '/gallery',
   },
   contact: {
-    title: 'Contact SPECO Interiors | Free Design Consultation',
+    title: 'Contact Speco Interior LLP | Free Design Consultation',
     description:
-      'Have a project in mind? Call SPECO Interiors on +91 90611 04584 or +91 94001 04541, or send an enquiry. Based in Mattakuzhi, Ernakulam.',
+      'Have a project in mind? Call Speco Interior LLP on +91 90611 04584 or +91 90611 04541, or send an enquiry. Based in Varikoli, Thiruvaniyoor, Ernakulam.',
     path: '/contact',
   },
   careers: {
-    title: 'Careers at SPECO Interiors | Join Our Team',
+    title: 'Careers at Speco Interior LLP | Join Our Team',
     description:
-      'Join SPECO Interiors. Careers in interior design, site execution, manufacturing, and sales with a client-first team.',
+      'Join Speco Interior LLP. Careers in interior design, site execution, manufacturing, and sales with a client-first team.',
     path: '/careers',
   },
   blogs: {
-    title: 'Interior Design Blog | SPECO Interiors Tips & Ideas',
+    title: 'Interior Design Blog | Speco Interior LLP Tips & Ideas',
     description:
-      'Ideas and insights on modular kitchens, wardrobes, living rooms, materials for Kerala homes, and turnkey interiors from the SPECO Interiors team.',
+      'Ideas and insights on modular kitchens, wardrobes, living rooms, materials for Kerala homes, and turnkey interiors from the Speco Interior LLP team.',
     path: '/blogs',
   },
   faq: {
-    title: 'FAQ | SPECO Interiors Interior Design Questions',
+    title: 'FAQ | Speco Interior LLP Interior Design Questions',
     description:
-      'Answers about SPECO Interiors services, timelines, in-house manufacturing, and how to start your interior project.',
+      'Answers about Speco Interior LLP services, timelines, in-house manufacturing, and how to start your interior project.',
     path: '/faq',
   },
   testimonials: {
-    title: 'Client Testimonials | SPECO Interiors',
+    title: 'Client Testimonials | Speco Interior LLP',
     description:
-      'What clients say about homes and workplaces designed and built by SPECO Interiors.',
+      'What clients say about homes and workplaces designed and built by Speco Interior LLP.',
     path: '/testimonials',
   },
   terms: {
-    title: 'Terms & Conditions | SPECO Interiors',
+    title: 'Terms & Conditions | Speco Interior LLP',
     description:
-      'Terms & Conditions for using the SPECO Interiors website and engaging our interior design, modular kitchen, and wardrobe services.',
+      'Terms & Conditions for using the Speco Interior LLP website and engaging our interior design, modular kitchen, and wardrobe services.',
     path: '/terms',
   },
   privacy: {
-    title: 'Privacy Policy | SPECO Interiors',
+    title: 'Privacy Policy | Speco Interior LLP',
     description:
-      'Privacy Policy for SPECO Interiors: how we handle contact details and enquiries from clients.',
+      'Privacy Policy for Speco Interior LLP: how we handle contact details and enquiries from clients.',
     path: '/privacy',
   },
 };
@@ -266,8 +270,8 @@ export function organizationJsonLd(settings) {
   const brand = settings?.brandName || BRAND_NAME;
   const social = settings?.social || {};
   const sameAs = [
-    social.instagramUrl || 'https://www.instagram.com/SPECOinteriors/',
-    social.facebookUrl,
+    social.instagramUrl || GEO.instagramUrl,
+    social.facebookUrl || GEO.facebookUrl,
     social.linkedinUrl,
     social.youtubeUrl,
     social.twitterUrl,
@@ -290,7 +294,7 @@ export function organizationJsonLd(settings) {
     '@type': 'Organization',
     '@id': `${SITE_URL}/#organization`,
     name: brand,
-    alternateName: [BRAND_SHORT, 'SPECO Interiors Kochi'],
+    alternateName: [BRAND_SHORT, 'SPECO Interiors', 'Speco Interior LLP Kochi'],
     url: SITE_URL,
     slogan: TAGLINE,
     logo: {
@@ -385,7 +389,7 @@ export function websiteJsonLd() {
     '@id': `${SITE_URL}/#website`,
     url: SITE_URL,
     name: BRAND_NAME,
-    alternateName: ['SPECO Interiors', 'SPECO Interiors Kochi'],
+    alternateName: ['SPECO', 'SPECO Interiors', 'Speco Interior LLP Kochi'],
     description: DEFAULT_DESCRIPTION,
     publisher: { '@id': `${SITE_URL}/#organization` },
     inLanguage: 'en-IN',
@@ -437,10 +441,10 @@ export function serviceJsonLd() {
       { '@type': 'AdministrativeArea', name: 'Ernakulam' },
     ],
     description:
-      'Full-service interior design, modular kitchens, custom wardrobes, living and bedroom interiors, commercial interiors, and complete turnkey installation by SPECO Interiors.',
+      'Full-service interior design, modular kitchens, custom wardrobes, living and bedroom interiors, commercial interiors, and complete turnkey installation by Speco Interior LLP.',
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'SPECO Interiors Services',
+      name: 'Speco Interior LLP Services',
       itemListElement: [
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Residential Interiors' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial Interiors' } },

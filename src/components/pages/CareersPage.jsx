@@ -22,7 +22,7 @@ export default function CareersPage() {
               <div className="col-lg-6 text-center text-white">
                 <h1 style={{ color: "white" }}>Careers</h1>
                 <p>
-                  Join SPECO Interiors - craft beautiful spaces with a team
+                  Join Speco Interior LLP - craft beautiful spaces with a team
                   rooted in care and built on trust. Explore open roles in
                   design, manufacturing, and operations.
                 </p>

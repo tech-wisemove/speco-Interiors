@@ -4,7 +4,7 @@ export const PRIVACY_FALLBACK = {
   title: 'Privacy Policy',
   content: `
     <p><em>Last updated: November 2026</em></p>
-    <p><strong>SPECO Interiors</strong> (“we”, “us”) respects your privacy. This policy explains how we handle information you share through our website and enquiries.</p>
+    <p><strong>Speco Interior LLP</strong> (“we”, “us”) respects your privacy. This policy explains how we handle information you share through our website and enquiries.</p>
 
     <h3>1. Information we collect</h3>
     <p>When you send a project enquiry, contact us, apply for a job, or subscribe, we may collect your name, phone number, email address, project location, type of project, budget range, project details, any CV or application details you submit, and any message you send.</p>
@@ -22,11 +22,11 @@ export const PRIVACY_FALLBACK = {
     <p>You may ask us to update or remove your contact details by reaching out via our <a href="${withBase('/contact')}">Contact</a> page.</p>
 
     <h3>6. Contact</h3>
-    <p>SPECO Interiors, Mattakuzhi, Ernakulam, Kerala, India. Questions about this policy: use the Contact page or call +91 90611 04584 or +91 94001 04541.</p>
+    <p>Speco Interior LLP, Varikoli, Thiruvaniyoor, Ernakulam, Kerala – 682308. Questions about this policy: use the Contact page or call +91 90611 04584 or +91 90611 04541.</p>
   `.trim(),
   seo: {
-    metaTitle: 'Privacy Policy | SPECO Interiors',
+    metaTitle: 'Privacy Policy | Speco Interior LLP',
     metaDescription:
-      'Privacy Policy for SPECO Interiors: how we handle contact details, project enquiries, and job applications.',
+      'Privacy Policy for Speco Interior LLP: how we handle contact details, project enquiries, and job applications.',
   },
 };

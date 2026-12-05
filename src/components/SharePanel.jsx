@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import QRCode from 'qrcode';
 
-const BRAND = 'SPECO Interiors';
+const BRAND = 'Speco Interior LLP';
 
 function loadImage(src) {
   return new Promise((resolve, reject) => {

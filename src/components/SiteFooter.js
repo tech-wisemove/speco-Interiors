@@ -20,7 +20,7 @@ const FOOTER_LINKS_RIGHT = [
 
 export default function SiteFooter({ settings }) {
   const logo = settings?.logoUrl || withBase('/images/logo-light.png');
-  const brand = settings?.brandName || 'SPECO Interiors';
+  const brand = settings?.brandName || 'Speco Interior LLP';
   const [done, setDone] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');

@@ -9,8 +9,8 @@ const LINKS = {
   quote: withBase('/contact'),
   brochure: withBase('/brochures/SPECO-catalogue-2026.pdf'),
   whatsapp: 'https://wa.me/9061104584',
-  instagram: 'https://www.instagram.com/SPECOinteriors/',
-  call: 'tel:+919400104541',
+  instagram: 'https://www.instagram.com/specointeriorllp/',
+  call: 'tel:+919061104541',
 };
 
 function isPastHero() {
