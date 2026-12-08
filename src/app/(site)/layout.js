@@ -758,7 +758,6 @@ export default function SiteLayout({ children }) {
 
         /* ---------- Project category detail + before/after slider ---------- */
         .projects-row__more {
-          display: inline-block;
           margin-top: 1.25rem;
         }
         .project-cat-hero__caption {

@@ -1839,25 +1839,22 @@ textarea.form-control {
     text-transform: uppercase;
     font-size: 12px;
     font-weight: bold;
-    position: relative;
     display: inline-flex;
     align-items: center;
+    gap: 0.35em;
     min-height: 44px;
     padding-top: 8px;
     padding-bottom: 8px;
-    padding-right: 20px;
 }
 
 .more-39291:after {
+    content: '\e317';
+    font-family: 'icomoon';
+    display: inline-block;
+    line-height: 1;
     -webkit-transform: rotate(180deg);
     -ms-transform: rotate(180deg);
     transform: rotate(180deg);
-    top: 0.5rem;
-    line-height: 0;
-    right: 0;
-    content: '\e317';
-    position: absolute;
-    font-family: 'icomoon';
 }
 
 a.more-39291 {
