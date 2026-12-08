@@ -15,7 +15,7 @@ const GALLERY = [
   { src: withBase('/images/projects/jpg/project-06.jpg'), meta: 'Design into Reality', title: 'Innovative interiors' },
   { src: withBase('/images/projects/jpg/project-07.jpg'), meta: 'Snapshots of Inspiration', title: 'Ignite your creativity' },
   { src: withBase('/images/projects/jpg/project-08.jpg'), meta: 'Colors of Life', title: 'Celebrate diversity' },
-  { src: withBase('/images/projects/jpg/project-09.jpg'), meta: 'Premium Quality', title: 'Living exhanced' },
+  { src: withBase('/images/projects/jpg/project-09.jpg'), meta: 'Premium Quality', title: 'Living enhanced' },
   { src: withBase('/images/projects/jpg/project-10.jpg'), meta: 'Timeless Expressions', title: 'Art that speaks' },
   { src: withBase('/images/projects/jpg/project-11.jpg'), meta: 'Lens on Creativity', title: 'Imagination in focus' },
   { src: withBase('/images/projects/jpg/project-12.jpg'), meta: 'Vanity Spaces', title: 'Clean lines, lasting finish' },
