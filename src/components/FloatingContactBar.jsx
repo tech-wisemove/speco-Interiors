@@ -83,6 +83,9 @@ export default function FloatingContactBar() {
             <span>GET A FREE QUOTE</span>
           </a>
 
+          {/* Temporarily disabled: Download Brochure — not in use for now; may be re-enabled later.
+              To restore: uncomment the <a> below (LINKS.brochure is still defined). */}
+          {/*
           <a
             href={LINKS.brochure}
             className="float-contact-bar__quote float-contact-bar__brochure"
@@ -94,6 +97,7 @@ export default function FloatingContactBar() {
           >
             <span>DOWNLOAD BROCHURE</span>
           </a>
+          */}
         </div>
 
         <div className="float-contact-bar__icons">

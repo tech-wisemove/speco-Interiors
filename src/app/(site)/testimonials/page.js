@@ -34,7 +34,7 @@ export default function TestimonialsPage() {
                 Our Clients
               </h2>
               <p>
-                Browse every review below — project photos, client names, and their words about working
+                Browse every review below, project photos, client names, and their words about working
                 with Speco Interior LLP.
               </p>
             </div>
