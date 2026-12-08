@@ -62,7 +62,6 @@ export default function HomeBelowProjects() {
                 <br />
                 Questions
               </h2>
-              <p>Quick answers about our services and process.</p>
             </div>
           </div>
 

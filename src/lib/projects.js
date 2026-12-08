@@ -22,10 +22,10 @@ const img = (n) =>
 
 export const PROJECT_CATEGORIES = [
   {
-    slug: 'living-room-interiors',
+    // slug: 'living-room-interiors',
     caption: 'Living Rooms',
     title: 'Living Room Interiors',
-    body: 'Thoughtfully designed living rooms that balance comfort, elegance, and everyday function — crafted with quality materials and lasting finishes for your home.',
+    body: 'Thoughtfully designed living rooms that balance comfort, elegance, and everyday function, crafted with quality materials and lasting finishes for your home.',
     cover: img(13),
     reverse: false,
     projects: [
@@ -60,10 +60,10 @@ export const PROJECT_CATEGORIES = [
     ],
   },
   {
-    slug: 'modular-kitchens',
+    // slug: 'modular-kitchens',
     caption: 'Modular Kitchens',
     title: 'Modular Kitchens',
-    body: 'Precision-built modular kitchens designed for efficiency and style — manufactured in-house with CNC cutting, edge banding, and quality craftsmanship you can trust.',
+    body: 'Precision-built modular kitchens designed for efficiency and style, manufactured in-house with CNC cutting, edge banding, and quality craftsmanship you can trust.',
     cover: img(19),
     reverse: true,
     projects: [
@@ -84,10 +84,10 @@ export const PROJECT_CATEGORIES = [
     ],
   },
   {
-    slug: 'bedroom-interiors',
+    // slug: 'bedroom-interiors',
     caption: 'Bedrooms',
     title: 'Bedroom Interiors',
-    body: 'Serene bedrooms with custom wardrobes, study nooks, and warm finishes — designed for rest and everyday ease.',
+    body: 'Serene bedrooms with custom wardrobes, study nooks, and warm finishes, designed for rest and everyday ease.',
     cover: img(17),
     reverse: false,
     projects: [
@@ -150,10 +150,10 @@ export const PROJECT_CATEGORIES = [
     ],
   },
   {
-    slug: 'wardrobes-dressing-units',
+    // slug: 'wardrobes-dressing-units',
     caption: 'Wardrobes',
     title: 'Wardrobes & Dressing Units',
-    body: 'Custom wardrobes and dressing units built to the millimetre — from floor-to-ceiling storage to backlit vanities, designed, manufactured and installed under one roof.',
+    body: 'Custom wardrobes and dressing units built to the millimetre, from floor-to-ceiling storage to backlit vanities, designed, manufactured and installed under one roof.',
     cover: img(10),
     reverse: true,
     projects: [

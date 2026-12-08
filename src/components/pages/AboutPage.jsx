@@ -55,7 +55,7 @@ export default function AboutPage() {
         </h2>
         <p>
           Speco Interior LLP creates elegant, functional, and timeless residential and
-          commercial interiors — delivering quality craftsmanship through innovative design and
+          commercial interiors, delivering quality craftsmanship through innovative design and
           advanced manufacturing in Kochi.
         </p>
         <p>

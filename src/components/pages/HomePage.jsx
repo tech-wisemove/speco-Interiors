@@ -57,7 +57,7 @@ export default function HomePage() {
               </p>
               <p className="mb-5">
 
-                With over a decade of industry experience, a customer-first approach, and advanced in-house manufacturing, we turn thoughtfully designed concepts into lasting spaces — built on honesty, quality, and trust.
+                With over a decade of industry experience, a customer-first approach, and advanced in-house manufacturing, we turn thoughtfully designed concepts into lasting spaces, built on honesty, quality, and trust.
               </p>
               <p>
                 <a href={withBase("/about")} className="more-39291">
@@ -265,7 +265,7 @@ export default function HomePage() {
                     </a>
                   </h3>
                   <p>
-                    Explore our work across living rooms, modular kitchens, bedrooms, dining areas, wardrobes, and office interiors — each project reflecting quality craftsmanship and thoughtful design.
+                    Explore our work across living rooms, modular kitchens, bedrooms, dining areas, wardrobes, and office interiors, each project reflecting quality craftsmanship and thoughtful design.
                   </p>
                   <p className="my-5">
                     <a href={withBase("/projects")} className="more-39291">
