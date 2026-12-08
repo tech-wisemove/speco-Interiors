@@ -121,8 +121,7 @@ export default function ServicesPage() {
             </div>
             <div className="col-lg-5">
               <p className="svc-intro__lead mb-0">
-                Residential and commercial interiors with quality craftsmanship, advanced in-house
-                manufacturing, and a customer-first approach, elegant, functional, and built to last.
+              We create elegant and functional residential and commercial interiors through expert craftsmanship, advanced in-house manufacturing, and a customer-first approach, delivering spaces that are thoughtfully designed and built to last.
               </p>
             </div>
           </div>
