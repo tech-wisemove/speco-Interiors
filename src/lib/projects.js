@@ -60,7 +60,7 @@ export const PROJECT_CATEGORIES = [
     ],
   },
   {
-    // slug: 'modular-kitchens',
+    slug: 'modular-kitchens',
     caption: 'Modular Kitchens',
     title: 'Modular Kitchens',
     body: 'Precision-built modular kitchens designed for efficiency and style, manufactured in-house with CNC cutting, edge banding, and quality craftsmanship you can trust.',
